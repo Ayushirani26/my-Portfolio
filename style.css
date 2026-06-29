@@ -256,9 +256,9 @@ body::after {
     margin-top: 30px;
     margin-left: 10px;
     border: none;
-    background-color:#3b3b51;
+    background-color: #3b3b51;
     height: 1px;
-    width: 900px;
+    width: 940px;
 }
 
 .about-content {
@@ -281,7 +281,8 @@ body::after {
     color: white;
     opacity: 80%;
 }
-.para2{
+
+.para2 {
     margin-top: 25px;
 }
 
@@ -293,7 +294,7 @@ body::after {
 
 .current-focus h2 {
     font-weight: bold;
-    color:  #a6a4d4;
+    color: #a6a4d4;
     font-size: 1rem;
     margin-bottom: 20px;
 }
@@ -313,6 +314,7 @@ body::after {
 
 .current-dsa:hover {
     transform: translateX(10px);
+    box-shadow: 0 12px 24px rgba(90, 83, 200, 0.45);
 }
 
 .current-dsa i {
@@ -321,22 +323,25 @@ body::after {
     border-radius: 8px;
     color: #9290C3;
     font-size: 1.2rem;
-    height:30px;
-    width:30px;
+    height: 30px;
+    width: 30px;
     padding: 2px;
 }
-.current-dsa p{
-     color: aliceblue;
+
+.current-dsa p {
+    color: aliceblue;
     font-size: 0.90rem;
     opacity: 50%;
     line-height: 15px;
     padding-left: 50px;
 }
-.current-dsa span{
+
+.current-dsa span {
     font-size: 1.2rem;
     color: white;
     margin-left: 20px;
 }
+
 .current-AI {
     background: transparent;
     border: 1px solid#212031;
@@ -352,6 +357,7 @@ body::after {
 
 .current-AI:hover {
     transform: translateX(10px);
+    box-shadow: 0 12px 24px rgba(90, 83, 200, 0.45);
 }
 
 
@@ -360,19 +366,21 @@ body::after {
     border: 1px solid#9290C3;
     border-radius: 8px;
     color: #9290C3;
-     font-size: 1.2rem;
-    height:30px;
-    width:30px;
+    font-size: 1.2rem;
+    height: 30px;
+    width: 30px;
     padding: 2px;
 }
-.current-AI p{
-     color: aliceblue;
+
+.current-AI p {
+    color: aliceblue;
     font-size: 0.90rem;
     opacity: 50%;
     line-height: 15px;
     padding-left: 50px;
 }
-.current-AI span{
+
+.current-AI span {
     font-size: 1.2rem;
     color: white;
     margin-left: 20px;
@@ -393,27 +401,144 @@ body::after {
 
 .current-hackathons:hover {
     transform: translateX(10px);
+    box-shadow: 0 12px 24px rgba(90, 83, 200, 0.45);
 }
 
 .current-hackathons i {
     background-color: transparent;
-    border: 2px solid  #676490;
+    border: 2px solid #676490;
     border-radius: 8px;
     color: #9290C3;
     font-size: 1.2rem;
-    height:30px;
-    width:30px;
+    height: 30px;
+    width: 30px;
     padding: 2px;
 }
-.current-hackathons p{
-     color: aliceblue;
+
+.current-hackathons p {
+    color: aliceblue;
     font-size: 0.90rem;
     opacity: 50%;
     line-height: 15px;
     padding-left: 50px;
 }
-.current-hackathons span{
+
+.current-hackathons span {
     font-size: 1.2rem;
     color: white;
     margin-left: 20px;
+}
+
+/* pageno-3 */
+.pageno-3 {
+    height: 600px;
+    background-color: #070b1d;
+    margin-left: 60px;
+    margin-right: 60px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 80px;
+}
+
+.skill {
+    height: 40px;
+    width: 95%;
+    display: flex;
+    background-color: #070b1d;
+    color: white;
+    align-content: center;
+    margin-bottom: 40px;
+}
+
+.skill h1 {
+    font-size: 2rem;
+    padding-left: 40px;
+}
+
+.skill hr {
+    margin-top: 30px;
+    margin-left: 10px;
+    border: none;
+    background-color: #3b3b51;
+    height: 1px;
+    width: 1000px;
+}
+
+.skill-box {
+    height: 300px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.skill-box article {
+    background-color: transparent;
+    border: 1px solid#212031;
+    border-radius: 22px;
+    height: 130px;
+    width: 350px;
+    padding: 20px;
+    color: white;
+}
+
+.skillbox-heading {
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.skillbox-heading h1 {
+    font-size: 1.2rem;
+}
+
+.percent {
+    font-size: 1rem;
+    color: #7a74e7;
+}
+
+.article-content {
+    transition: transform 0.3s ease ,box-shadow 0.3s ease;
+}
+
+.article-content:hover {
+    transform: translateY(-10px);
+   box-shadow: 0 12px 24px rgba(90, 83, 200, 0.45);
+}
+
+.article-content p {
+    color: #9A99AD;
+    font-size: 0.85rem;
+    font-family: poppins;
+    margin-top: 4px;
+}
+
+.percent-box {
+    height: 8px;
+    width: 300px;
+    background-color: #212031;
+    border: 1px solid#212031;
+    border-radius: 22px;
+    overflow: hidden;
+    margin-top: 16px;
+}
+.fill{
+    height:100%;
+    border-radius:20px;
+    background: linear-gradient(90deg, #7C3AED, #A855F7);
+    animation: fillJava 1.2s ease forwards;
+}
+.fill-java{
+    width:85%;
+}
+
+@keyframes fillJava{
+    from{
+        width:0;
+    }
+    to{
+        width:85%;
+    }
 }
