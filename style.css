@@ -315,6 +315,7 @@ body::after {
 .current-dsa:hover {
     transform: translateX(10px);
     box-shadow: 0 12px 24px rgba(90, 83, 200, 0.45);
+    border-color:#7C3AED;
 }
 
 .current-dsa i {
@@ -358,6 +359,7 @@ body::after {
 .current-AI:hover {
     transform: translateX(10px);
     box-shadow: 0 12px 24px rgba(90, 83, 200, 0.45);
+    border-color:#7C3AED;
 }
 
 
@@ -402,6 +404,7 @@ body::after {
 .current-hackathons:hover {
     transform: translateX(10px);
     box-shadow: 0 12px 24px rgba(90, 83, 200, 0.45);
+    border-color:#7C3AED;
 }
 
 .current-hackathons i {
@@ -500,12 +503,14 @@ body::after {
 }
 
 .article-content {
-    transition: transform 0.3s ease ,box-shadow 0.3s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+   
 }
 
 .article-content:hover {
     transform: translateY(-10px);
-   box-shadow: 0 12px 24px rgba(90, 83, 200, 0.45);
+    box-shadow: 0 12px 24px rgba(90, 83, 200, 0.45);
+    border-color:#7C3AED;
 }
 
 .article-content p {
@@ -519,26 +524,223 @@ body::after {
     height: 8px;
     width: 300px;
     background-color: #212031;
-    border: 1px solid#212031;
+    border: 1px solid #212031;
     border-radius: 22px;
     overflow: hidden;
     margin-top: 16px;
 }
-.fill{
-    height:100%;
-    border-radius:20px;
+
+.fill {
+    height: 100%;
+    border-radius: 20px;
     background: linear-gradient(90deg, #7C3AED, #A855F7);
-    animation: fillJava 1.2s ease forwards;
-}
-.fill-java{
-    width:85%;
 }
 
-@keyframes fillJava{
-    from{
-        width:0;
+.fill-java {
+    width: 85%;
+    animation: fill-Java 1.2s ease forwards;
+}
+
+.fill-python {
+    width: 88%;
+    animation: fill-python 1.2s ease forwards;
+}
+
+.fill-sql {
+    width: 75%;
+    animation: fill-sql 1.2s ease forwards;
+}
+
+.fill-react {
+    width: 80%;
+    animation: fill-react 1.2s ease forwards;
+}
+
+.fill-git {
+    width: 82%;
+    animation: fill-git 1.2s ease forwards;
+}
+
+.fill-ml {
+    width: 70%;
+    animation: fill-ml 1.2s ease forwards;
+}
+
+@keyframes fill-Java {
+    from {
+        width: 0;
     }
-    to{
-        width:85%;
+
+    to {
+        width: 85%;
     }
+}
+
+@keyframes fill-python {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 88%;
+    }
+}
+
+@keyframes fill-sql {
+    from {
+        width: 0%;
+    }
+
+    to {
+        width: 75%;
+    }
+
+}
+
+@keyframes fill-react {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 80%;
+    }
+}
+
+@keyframes fill-git {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 82%;
+    }
+}
+
+@keyframes fill-ml {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 70%;
+    }
+}
+
+/* Pageno-4 */
+.pageno-4 {
+    height: 600px;
+    background-color: #070b1d;
+    margin-left: 60px;
+    margin-right: 60px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 80px;
+}
+
+.projects {
+    height: 40px;
+    width: 95%;
+    display: flex;
+    background-color: #070b1d;
+    color: white;
+    align-content: center;
+    margin-bottom: 40px;
+}
+
+.projects h1 {
+    font-size: 2rem;
+    padding-left: 40px;
+}
+
+.projects hr {
+    margin-top: 30px;
+    margin-left: 10px;
+    border: none;
+    background-color: #3b3b51;
+    height: 1px;
+    width: 1000px;
+}
+
+.project-box {
+    height: 500px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+
+}
+
+.project-box article {
+    background-color: transparent;
+    height: 230px;
+    width: 480px;
+    border: 1px solid #212031;
+    border-radius: 22px;
+    color: white;
+    padding: 24px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-box article:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 12px 24px rgba(90, 83, 200, 0.45);
+    border-color:#7C3AED;
+}
+
+.box h3 {
+    font-size: 1.2rem;
+}
+
+.box p {
+    font-family: poppins;
+    line-height: 20px;
+    color: #9A99AD;
+    font-size: 0.85rem;
+    margin-top: 8px;
+}
+
+.box ul {
+    margin-top: 20px;
+    display: flex;
+    align-content: center;
+    justify-content: left;
+    gap: 8px;
+}
+
+.box li {
+    border: 1px solid #212031;
+    border-radius: 8px;
+    font-family: monospace;
+    font-size: 0.80rem;
+    background-color: #212031;
+    color: #908bc4;
+    padding: 4px 10px;
+    display: flex;
+    align-content: center;
+}
+
+.git {
+    height: 40px;
+    width: 430px;
+    border-top: 1px solid #3b3b51;
+    margin-top: 20px;
+    padding-top: 16px;
+
+}
+
+.git a {
+    font-size: 0.85rem;
+    font-family: poppins;
+    color: #9A99AD;
+}
+
+.git i {
+    color:  #9290C3
+    
+}
+
+.git span {
+    margin-left: 10px;
 }
