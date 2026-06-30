@@ -315,7 +315,7 @@ body::after {
 .current-dsa:hover {
     transform: translateX(10px);
     box-shadow: 0 12px 24px rgba(90, 83, 200, 0.45);
-    border-color:#7C3AED;
+    border-color: #7C3AED;
 }
 
 .current-dsa i {
@@ -359,7 +359,7 @@ body::after {
 .current-AI:hover {
     transform: translateX(10px);
     box-shadow: 0 12px 24px rgba(90, 83, 200, 0.45);
-    border-color:#7C3AED;
+    border-color: #7C3AED;
 }
 
 
@@ -404,7 +404,7 @@ body::after {
 .current-hackathons:hover {
     transform: translateX(10px);
     box-shadow: 0 12px 24px rgba(90, 83, 200, 0.45);
-    border-color:#7C3AED;
+    border-color: #7C3AED;
 }
 
 .current-hackathons i {
@@ -504,13 +504,13 @@ body::after {
 
 .article-content {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
-   
+
 }
 
 .article-content:hover {
     transform: translateY(-10px);
     box-shadow: 0 12px 24px rgba(90, 83, 200, 0.45);
-    border-color:#7C3AED;
+    border-color: #7C3AED;
 }
 
 .article-content p {
@@ -629,7 +629,7 @@ body::after {
 
 /* Pageno-4 */
 .pageno-4 {
-    height: 600px;
+    height: 800px;
     background-color: #070b1d;
     margin-left: 60px;
     margin-right: 60px;
@@ -686,7 +686,7 @@ body::after {
 .project-box article:hover {
     transform: translateY(-12px);
     box-shadow: 0 12px 24px rgba(90, 83, 200, 0.45);
-    border-color:#7C3AED;
+    border-color: #7C3AED;
 }
 
 .box h3 {
@@ -737,10 +737,165 @@ body::after {
 }
 
 .git i {
-    color:  #9290C3
-    
+    color: #9290C3
 }
 
 .git span {
     margin-left: 10px;
+}
+
+/* pageno-5 */
+.pageno-5 {
+    height: 600px;
+    background-color: #070b1d;
+    margin-left: 60px;
+    margin-right: 60px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 80px;
+}
+
+.DSA {
+    height: 40px;
+    width: 95%;
+    display: flex;
+    background-color: #070b1d;
+    color: white;
+    align-content: center;
+    margin-bottom: 40px;
+}
+
+.DSA h1 {
+    font-size: 2rem;
+    padding-left: 40px;
+}
+
+.DSA hr {
+    margin-top: 30px;
+    margin-left: 10px;
+    border: none;
+    background-color: #3b3b51;
+    height: 1px;
+    width: 800px;
+}
+
+.Dsa-div {
+    background-color: transparent;
+    border: 1px solid #212031;
+    border-radius: 22px;
+    height: 340px;
+    width: 95%;
+    padding: 32px;
+}
+
+.dsa-content {
+    height: 95px;
+    width: 910px;
+    background-color: transparent;
+}
+
+.dsa-content p {
+    font-family: monospace;
+    font-size: 1rem;
+    color: #7a74e7;
+}
+
+.dsa-content h3 {
+    font-size: 3.5rem;
+    font-weight: bolder;
+    color: white;
+    margin-top: 4px;
+}
+
+.dsa-content span {
+    font-family: poppins;
+    color: #908bc4;
+    margin-top: 4px;
+}
+
+.all-box {
+    height: 150px;
+    width: 910px;
+    margin-top: 32px;
+    display: flex;
+    gap: 40px;
+    justify-content: flex-start;
+}
+
+.dsa-box {
+    background-color: transparent;
+    color: white;
+    border: 1px solid #212031;
+    border-radius: 22px;
+    height: 150px;
+    width: 300px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: flex-start;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.dsa-box:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(90, 83, 200, 0.45);
+    border-color: #7C3AED;
+}
+
+.progress-circle{
+    position:relative;
+    width:120px;
+    height:120px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.progress-circle svg{
+    width:120px;
+    height:120px;
+}
+
+.progress-circle span{
+    position:absolute;
+    inset:0;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size:22px;
+    font-weight:600;
+}
+
+.bg {
+    fill: none;
+    stroke: #2f2f40;
+    stroke-width: 8;
+}
+
+.progress {
+    fill: none;
+    stroke: #930a90;
+    stroke-width: 8;
+    stroke-linecap: round;
+}
+
+.level-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.level-info h3{
+    font-size: 1rem;
+    font-weight:bold;
+}
+
+.level-info p {
+    color: rgba(240, 248, 255, 0.65);
+    margin-top: 4px;
 }
